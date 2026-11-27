@@ -68,7 +68,7 @@ pip install git+https://github.com/Hazardous9hub/EDA-Data-Profile-Tool.git
 
 Then in Python:
 ```python
-from EDA-Data-Profile-Tool import profile_data
+from eda_tools import profile_data
 ```
 
 ---
